@@ -13,9 +13,9 @@ class User:
         self.full_name = f"{self.first_name} {self.last_name}"
     def describe_user(self):
         print(f"Accessing user {self.user_id}: ") 
-        print(f"{self.full_name} last logged in {self.last_login}")
+        print(f"{self.full_name} last logged in on {self.last_login}")
     def greet_user(self):
-        print(f"Welcome to the Jungle {self.full_name}, You gonna die ")
+        print(f"Welcome to the jungle {self.full_name}, you gonna die ")
 
 jim = User(first_name='Jim', 
            last_name='Bob', 
