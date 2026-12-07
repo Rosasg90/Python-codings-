@@ -10,27 +10,27 @@ class User:
         self.user_id = user_id
         self.last_login = last_login 
         self.password = password
-        self.full_name = f"{self.first_name} {self.last_name} "
+        self.full_name = f"{self.first_name} {self.last_name}"
     
     def describe_user(self):
         print(f"Accessing user {self.user_id}: ") 
-        print(f"{self.full_name} last logged in {self.last_login}")
+        print(f"{self.full_name} last logged in on {self.last_login}")
     
     def greet_user(self):
-        print(f"Welcome to the Jungle {self.full_name}, You gonna die ")
+        print(f"Welcome to the jungle {self.full_name}, you gonna die ")
     
     def new_login( self, month, day, year):
         self.month = month 
         self.year = year 
         self.day = day
         if(self.month > 12 or self.month < 0):
-            print(f"This is not a valid month.")
+            print(f"This is not a valid month")
             return
         if(self.year > 2025 or self.year < 0):
-            print(f"This is not a valid year.")
+            print(f"This is not a valid year")
             return
         if(self.day > 31 or self.day < 0):
-            print(f"This is not a vaild day.")
+            print(f"This is not a vaild day")
             return
         
         
